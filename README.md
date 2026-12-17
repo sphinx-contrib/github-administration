@@ -4,11 +4,15 @@ This repository is used for managing the sphinx-contrib GitHub organization, inc
 
 ## How do I add a new repo to sphinx-contrib?
 
-1. Create the repository elsewhere, such as under your personal account.
-2. File a ticket [here](https://github.com/sphinx-contrib/github-administration/issues) asking to join the organization, including a link to the repository being added.
-3. Accept the invitation to join the organization.
-4. Use the GitHub UI to move the repository into the organization (you will need administrator/owner rights on the repository to do this). See [the GitHub documentation on repository transfer](https://help.github.com/en/github/administering-a-repository/transferring-a-repository) for details.
-5. After it is moved, rename the repository to remove prefixes like `sphinx`, `sphinx-contrib`, and `sphinxcontrib`. Don't forget to update the documentation in the repository, too!
+The sphinx-contrib GitHub organization provides a home for widely used and broadly useful Sphinx extensions.
+It is intended to help maintainers share the maintenance burden.
+To be considered for inclusion, a project must have an existing user base and multiple releases.
+If your project meets these criteria, you can request to transfer it to the organization by following the steps below.
+
+1. File a ticket [here](https://github.com/sphinx-contrib/github-administration/issues) asking to join the organization, including a link to the repository being added.
+1. Accept the invitation to join the organization.
+1. Use the GitHub UI to move the repository into the organization (you will need administrator/owner rights on the repository to do this). See [the GitHub documentation on repository transfer](https://help.github.com/en/github/administering-a-repository/transferring-a-repository) for details.
+1. After it is moved, rename the repository to remove prefixes like `sphinx`, `sphinx-contrib`, and `sphinxcontrib`. Don't forget to update the documentation in the repository, too!
 
 ## How do I add a project to the sphinx-contrib PyPI organization?
 
